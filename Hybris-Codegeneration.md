@@ -11,3 +11,4 @@ The code generator needs following files to generate the hybris database binding
 - resources/advanced.properties
 - resources/schemas/beans.xsd
 
+
