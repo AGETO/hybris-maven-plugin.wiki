@@ -8,16 +8,16 @@ you need to do following steps after the code generator has finished its work
     * target/tomcat/conf/server.xml (a ready-to-use template can be found [here](configfiles/server.xml) - maybe you have to customize the port numbers if needed)
     
 2. Edit dependencies in extensions pom.xml:
-* hac-web:
-  * add following exclusion for all dependencies it is a transitive dependency of:
-        <exclusion>
+  * hac-web:
+    * add following exclusion for all dependencies it is a transitive dependency of:
+        `<exclusion>
             <groupId>javax.servlet</groupId>
             <artifactId>servlet-api</artifactId>
-        </exclusion>
-  * add following dependency:
-        <dependency>
+        </exclusion>`
+    * add following dependency:
+        `<dependency>
             <groupId>javax.servlet</groupId>
             <artifactId>javax.servlet-api</artifactId>
             <version>3.0.1</version>
             <scope>provided</scope>
-        </dependency>
+        </dependency>`
