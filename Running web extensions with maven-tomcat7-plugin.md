@@ -3,9 +3,9 @@ you need to do following steps after the code generator has finished its work
 (later on this will be automatically done by the hybris maven plugin):
 
 1. Add needed files to the extensions folder:
-* hac-web:
-  * jmxremote.access (can be copied from %HYBRIS_DIR%/config/tomcat/conf/jmxremote.access)
-  * target/tomcat/conf/server.xml (a ready-to-use template can be found [here](configfiles/server.xml) - maybe you have to customize the port numbers if needed)
+  * hac-web:
+    * jmxremote.access (can be copied from %HYBRIS_DIR%/config/tomcat/conf/jmxremote.access)
+    * target/tomcat/conf/server.xml (a ready-to-use template can be found [here](configfiles/server.xml) - maybe you have to customize the port numbers if needed)
     
 2. Edit dependencies in extensions pom.xml:
 * hac-web:
