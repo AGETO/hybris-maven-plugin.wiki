@@ -10,14 +10,14 @@ you need to do following steps after the code generator has finished its work
 2. Edit dependencies in extensions pom.xml:
   * hac-web:
     * add following exclusion for all dependencies it is a transitive dependency of:
-        `<exclusion>
+        ```<exclusion>
             <groupId>javax.servlet</groupId>
             <artifactId>servlet-api</artifactId>
-        </exclusion>`
+        </exclusion>```
     * add following dependency:
-        `<dependency>
+        ```<dependency>
             <groupId>javax.servlet</groupId>
             <artifactId>javax.servlet-api</artifactId>
             <version>3.0.1</version>
             <scope>provided</scope>
-        </dependency>`
+        </dependency>```
