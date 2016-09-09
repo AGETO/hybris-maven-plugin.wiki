@@ -12,4 +12,6 @@ The hybris suite has some problems which shall be addressed by this plugin:
 * <a href="Hybris-suite-problems---detail#ant">Hybris is using ANT build system</a>
     
 ## Goals of the hybris maven plugin
-* 
+* The plugin should package every extension into an own archive file.
+
+* It should restructure the hybris suite in that way that it can be imported, compiled and run with maven
