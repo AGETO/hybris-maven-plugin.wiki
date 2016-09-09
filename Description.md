@@ -32,3 +32,5 @@ The hybris suite has some problems which shall be addressed by this plugin:
     The hybris suite is built with the out dated build system ANT, which
     is not as well structured and standardized as modern build systems
     like maven, gradle, etc.
+    So as a developer you need a lot of time if you want know what is
+    going on while the build is running.
