@@ -6,7 +6,7 @@ you need to do following steps after the code generator has finished its work
   * hac-web:
     * jmxremote.access (can be copied from %HYBRIS_DIR%/config/tomcat/conf/jmxremote.access)
     * target/tomcat/conf/server.xml (a ready-to-use template can be found [here](configfiles/server.xml) - maybe you have to customize the port numbers if needed)
-    
+        
 2. Edit dependencies in extensions pom.xml:
   * hac-web:
     * add following exclusion for all dependencies it is a transitive dependency of:
