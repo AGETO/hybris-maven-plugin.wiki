@@ -3,6 +3,7 @@
 ## Preparing the code generator to be run
 For being able to run the Hybris code generator successfully you have to
 provide following files in the hybris fake structure:
+
 - project.properties
 - extensions.xml
 - resources/advanced.properties
