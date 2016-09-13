@@ -1,7 +1,7 @@
 # Project Description
 
 ## Problems of the hybris suite
-The hybris suite has some problems which shall be addressed by this plugin:
+The Hybris suite has some problems which shall be addressed by this plugin:
 
 * <a href="Hybris-suite-problems---detail#target_system">Hybris has to be built at the target system</a>
 
@@ -14,4 +14,4 @@ The hybris suite has some problems which shall be addressed by this plugin:
 ## Goals of the hybris maven plugin
 * The plugin should package every extension into an own archive file.
 
-* It should restructure the hybris suite in that way that it can be imported, compiled and run with maven
+* It should restructure the Hybris suite in that way that it can be imported, compiled and run with Maven.
