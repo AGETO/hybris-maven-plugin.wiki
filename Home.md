@@ -6,7 +6,7 @@ Welcome to the hybris-maven-plugin wiki!
     2. [Goals of the Hybris Maven Plugin](description#goals)
     3. [Current status](description#status)
     4. [TODOs](description#todo)
-    5. [Compatibility list](description#compatibility)
+    5. [Supported Hybris versions](description#compatibility)
 
 2. [The build process](build-process)
 

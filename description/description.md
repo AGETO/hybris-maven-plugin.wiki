@@ -36,7 +36,7 @@ the problems mentioned above:
 
 * introduce more unit tests for improving code coverage
 
-## <a name="compatibility">Compatibility list</a>
+## <a name="compatibility">Supported Hybris versions</a>
 The Hybris Maven Plugin have been tested with following Hybris versions:
 
 **Version** | **Status**
