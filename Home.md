@@ -10,4 +10,4 @@ Welcome to the hybris-maven-plugin wiki!
 2. [The build process](build/build-process.md)
 
 3. Running the hybris suite
-    1. [Running web extensions with Maven Tomcat7 plugin](running-web-extensions-with-maven-tomcat7-plugin.md)
+    1. Running web extensions with Maven Tomcat7 plugin
