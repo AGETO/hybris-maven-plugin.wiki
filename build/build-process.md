@@ -1,6 +1,8 @@
 # Build process of the Hybris Maven plugin
+
 When the Hybris Maven plugin builds the Hybris suite, following steps have 
 to be done:
+
 1. Scan the Hybris suite and generate a list of all its extensions and determine version of the Hybris suite
 2. Restructure extensions with all necessary files into a Maven extension in a temporary folder
 3. Restructure Hybris platform into the temporary folder
