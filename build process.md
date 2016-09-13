@@ -4,5 +4,5 @@ to be done:
 1. Scan the Hybris suite and generate a list of all its extensions and determine version of the Hybris suite
 2. Restructure extensions with all necessary files into a Maven extension in a temporary folder
 3. Restructure Hybris platform into the temporary folder
-4. Call the Hybris code generator for building the database model
+4. [Call the Hybris code generator for building the database model](hybris-code-generation.md)
 5. Deploy generated JAR and WAR files to target system and run it
