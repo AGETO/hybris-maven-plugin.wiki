@@ -7,7 +7,7 @@ Welcome to the hybris-maven-plugin wiki!
     3. [Current status](description/description.md#status)
     4. [TODOs](description/description.md#todo)
 
-2. [The build process](build/build_process.md)
+2. [The build process](build/build-process.md)
 
 3. Running the hybris suite
     1. Running web extensions with Maven Tomcat7 plugin
