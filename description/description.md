@@ -35,3 +35,10 @@ the problems mentioned above:
 * making "hac-web" to start successfully when called with Tomcat7 Maven plugin
 
 * introduce more unit tests for improving code coverage
+
+## <a name="compatibility">Compatibility list</a>
+The Hybris Maven Plugin have been tested with following Hybris versions:
+
+**Version** | **Status**
+---|---
+ 5.5.1.1 | work in progress
